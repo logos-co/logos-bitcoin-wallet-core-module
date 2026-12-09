@@ -1,7 +1,7 @@
 {
   "name": "bitcoin_wallet_core_module",
   "display_name": "Bitcoin Wallet Core",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "core",
   "interface": "cdylib",
   "concurrency": "multi",
